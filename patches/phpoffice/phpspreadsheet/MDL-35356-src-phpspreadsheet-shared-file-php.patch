@@ -1,6 +1,8 @@
---- /dev/null
-+++ ../src/PhpSpreadsheet/Shared/File.php
-@@ -112,6 +112,13 @@
+diff --git a/src/PhpSpreadsheet/Shared/File.php b/src/PhpSpreadsheet/Shared/File.php
+index 022c1bb0d1..7f11feea93 100644
+--- a/src/PhpSpreadsheet/Shared/File.php
++++ b/src/PhpSpreadsheet/Shared/File.php
+@@ -112,6 +112,13 @@ class File
       */
      public static function sysGetTempDir(): string
      {
